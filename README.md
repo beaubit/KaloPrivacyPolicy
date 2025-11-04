@@ -1,2 +1,2 @@
-# KaloPrivacyPolicy
-Kalo App Privacy Policy
+# CalCoachPrivacyPolicy
+CalCoach App Privacy Policy
